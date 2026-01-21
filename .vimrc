@@ -5,6 +5,9 @@ hi CursorLine term=none cterm=none ctermbg=24
 set hlsearch
 set number
 set nowrap
+set tabstop=4
+set shiftwidth=4
+set smartindent
 
 " オムニ補完の設定（insertモードでCtrl+oで候補を出す、Ctrl+n Ctrl+pで選択、Ctrl+yで確定）
 set omnifunc=pythoncomplete#Complete
@@ -20,3 +23,4 @@ set statusline=%<%F\ %m%r%h%w%{'['.(&fenc!=''?&fenc:&enc).']['.&ff.']'}%=%l,\ [T
 
 " Ctrl-L で検索ハイライトを消す
 nmap <C-l> <C-l>:nohlsearch<CR>
+
