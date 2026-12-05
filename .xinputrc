@@ -1,0 +1,2 @@
+# im-config: KDE Wayland では KWin が fcitx5 を起動するため IM 変数を設定しない
+run_im none
